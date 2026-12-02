@@ -23,6 +23,6 @@ permissions:
 
 jobs:
   ci:
-    uses: dl9pf-agl/agl-ci/.github/workflows/layer-ci.yml@2c1c661152d234206ee9e8e5d6c43c00b0a9ead8 # main (agl-ci 2c1c661: builder from the latest Debian)
+    uses: dl9pf-agl/agl-ci/.github/workflows/layer-ci.yml@4d1909bbc8f468e4097bb82a051995c562d6ff2b # main (agl-ci 4d1909b: result folder inside the image folder)
     with:
       mode: ${{ inputs.mode || 'build' }}   # without this the dispatch input `mode` is ignored (the default `build` of layer-ci.yml always wins)
