@@ -23,6 +23,6 @@ permissions:
 
 jobs:
   ci:
-    uses: dl9pf-agl/agl-ci/.github/workflows/layer-ci.yml@4d1909bbc8f468e4097bb82a051995c562d6ff2b # main (agl-ci 4d1909b: result folder inside the image folder)
+    uses: dl9pf-agl/agl-ci/.github/workflows/layer-ci.yml@d8b376e8012a1b428fdef0cfbfd93480d28167e7 # main (agl-ci d8b376e: resolved-pins.yml in each nightly folder)
     with:
       mode: ${{ inputs.mode || 'build' }}   # without this the dispatch input `mode` is ignored (the default `build` of layer-ci.yml always wins)
