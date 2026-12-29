@@ -23,6 +23,6 @@ permissions:
 
 jobs:
   ci:
-    uses: dl9pf-agl/agl-ci/.github/workflows/layer-ci.yml@d8b376e8012a1b428fdef0cfbfd93480d28167e7 # main (agl-ci d8b376e: resolved-pins.yml in each nightly folder)
+    uses: dl9pf-agl/agl-ci/.github/workflows/layer-ci.yml@7bede0df3ea63df7fe90bcd1bd37d688ca30edba # main (agl-ci 7bede0d: shallow kas clones in CI)
     with:
       mode: ${{ inputs.mode || 'build' }}   # without this the dispatch input `mode` is ignored (the default `build` of layer-ci.yml always wins)
