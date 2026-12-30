@@ -23,6 +23,6 @@ permissions:
 
 jobs:
   ci:
-    uses: dl9pf-agl/agl-ci/.github/workflows/layer-ci.yml@7bede0df3ea63df7fe90bcd1bd37d688ca30edba # main (agl-ci 7bede0d: shallow kas clones in CI)
+    uses: dl9pf-agl/agl-ci/.github/workflows/layer-ci.yml@3797fde355dc4d95ca18319acb9db96371928874 # main (agl-ci 3797fde: no shallow clones with premirrors)
     with:
       mode: ${{ inputs.mode || 'build' }}   # without this the dispatch input `mode` is ignored (the default `build` of layer-ci.yml always wins)
